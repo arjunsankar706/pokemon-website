@@ -14,3 +14,6 @@ I enjoy playing competitive Pokémon.
 **Swampert is one of my favorite Pokémon!**
 
 [Visit Pokémon's official website](https://www.pokemon.com/)
+
+
+[Explore my favorite Pokémon](pokemon.html)
